@@ -1,0 +1,1 @@
+An endeavor with the goal of digitalizing the NGO activities . The objective of this initiative is to achieve a dynamic website for increasing the outreach of the NGO, and we hope to significantly improve the overall workflow of the organization
